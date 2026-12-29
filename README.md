@@ -92,5 +92,5 @@ drops 5% first?" slider and CSV upload), a replay of 2005–2018, and the scoreb
 
 ## Credits
 
-Elen Janoyan, developed with the help of an AI assistant (Claude). Price data: Yahoo Finance, through the
+Elen Janoyan.  Price data: Yahoo Finance, through the
 [`arch`](https://github.com/bashtage/arch) package.
